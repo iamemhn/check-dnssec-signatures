@@ -4,7 +4,7 @@ github:              "iamemhn/check-dnssec-signatures"
 license:             BSD3
 author:              "Ernesto Hernández-Novich"
 maintainer:          "github@iamemhn.link"
-copyright:           "2020 Ernesto Hernández-Novich"
+copyright:           "© 2020-2026 Ernesto Hernández-Novich"
 
 extra-source-files:
 - README.md
