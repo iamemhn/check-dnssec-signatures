@@ -1,10 +1,8 @@
 cabal-version: 1.12
 
--- This file has been generated from package.yaml by hpack version 0.33.0.
+-- This file has been generated from package.yaml by hpack version 0.39.6.
 --
 -- see: https://github.com/sol/hpack
---
--- hash: d36cd1f3a25660192ad68121b2a929471de47aad66d42c9e01f2427a36c0a729
 
 name:           check-dnssec-signatures
 version:        0.1.0.1
@@ -13,7 +11,7 @@ homepage:       https://github.com/iamemhn/check-dnssec-signatures#readme
 bug-reports:    https://github.com/iamemhn/check-dnssec-signatures/issues
 author:         Ernesto Hernández-Novich
 maintainer:     github@iamemhn.link
-copyright:      2020 Ernesto Hernández-Novich
+copyright:      © 2020-2026 Ernesto Hernández-Novich
 license:        BSD3
 license-file:   LICENSE
 build-type:     Simple
